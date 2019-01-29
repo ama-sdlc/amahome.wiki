@@ -20,4 +20,4 @@ User Story #3: A game that has collision detection, so that users can get very c
 
 User Story #4: A game that has a score function, so that users can have something to work towards and get engaged with a competitive nature.
 
-
+User Story #5: A game that has randomly spawning enemies, so that users can adapt to different circumstances and the game does not stay the same.
