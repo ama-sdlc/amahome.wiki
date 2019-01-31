@@ -21,6 +21,8 @@ User Story #4: A game that has a score function, so that users can have somethin
 
 User Story #5: A game that has randomly spawning enemies, so that users can adapt to different circumstances and the game does not stay the same.
 
+User Story #6: A game that has a countdown to the end of the game, so that users are automatically given another incentive to speed up and become more competitive, therefore more immersed in the game.
+
 # **Sprint Backlog**
 ![ama projected burndown chart](https://user-images.githubusercontent.com/43788599/52063609-f4ff0880-2540-11e9-89d7-3f7d9f160d57.png)
 
