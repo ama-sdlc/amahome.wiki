@@ -1,3 +1,3 @@
 **Photo**
 
-![](file:///Users/michael.cronin/Downloads/20190131_094724.jpg) Image
+file:///Users/michael.cronin/Downloads/20190131_094724.jpg
