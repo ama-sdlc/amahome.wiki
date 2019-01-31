@@ -6,3 +6,4 @@ In preparation for our next Scrum, our team will be working on the weekend to co
 
 
 # **Standup Meeting Photo**
+![20190131_094724](https://user-images.githubusercontent.com/43788599/52070580-267ed080-254f-11e9-8527-fe562afb0b70.jpg)
