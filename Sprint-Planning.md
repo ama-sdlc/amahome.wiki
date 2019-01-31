@@ -1,5 +1,3 @@
-# **About Us**
-
 # **Our Roles**
 
 Alen Niu - Senior Coder, Development Team
