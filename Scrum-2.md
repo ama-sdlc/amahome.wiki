@@ -1,5 +1,6 @@
 # **Standup Meeting Picture**
-A picture of our Standup Meeting
+A picture of our second Scrum standup meeting.
+
 ![img_0139](https://user-images.githubusercontent.com/43788599/52228335-1f71fe00-2880-11e9-90db-49eed52384f0.JPG)
 
 
