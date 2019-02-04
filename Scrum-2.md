@@ -5,7 +5,9 @@ A picture of our second Scrum standup meeting.
 
 
 # **Review of Progress**
-A review of what was accomplished over the weekend since the last scrum
+The review of the progress on the game over the weekend yielded mediocre results. Overall, we weren't as effective as we projected due to the fact we only completed one of the two delegated user stories. This lack of efficacy was most likely due to our novice proficiency in the foreign game development language, Javascript. In conclusion, this review of progress was vital as it revealed that we'll have to work harder to stay true to our Burndown chart. 
+
+ 
 
 
 
