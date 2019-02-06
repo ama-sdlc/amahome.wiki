@@ -18,10 +18,10 @@ Alex:
 - Find graphics
 
 Cronin
-- Collision detection
+- Timer
 
 Alen
-- Timer
+- Collision detection
 
 
 
