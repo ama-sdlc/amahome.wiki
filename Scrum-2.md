@@ -18,7 +18,7 @@ Alex:
 - Find graphics
 
 Cronin
-- Timer
+- Projectiles
 
 Alen
 - Collision detection
