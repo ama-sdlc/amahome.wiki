@@ -13,7 +13,7 @@ As the product owner, Alex Bastin, I want:
 
 User Story #1: A game that has audio(sound effects and music) so that the user becomes more engaged in the game.
 
-User Story #2: A game that has a two-player mode, so that users can play with their friends and have a fun time as well as getting competitive.
+User Story #2: A game that allows the user to shoot projectiles at enemies so that the user has a way to eliminate potential threats and win the game.
 
 User Story #3: A game that has collision detection, so that users can get very competitive with each other(detecting collisions with other objects that add to their score).
 
