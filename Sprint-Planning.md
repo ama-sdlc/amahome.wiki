@@ -9,7 +9,7 @@ Michael Cronin - Product Owner, Development Team, Coder
 
 # **Sprint Backlog**
 
-As the product owner, I Michael Cronin, want:
+As the product owner, I, Alex Bastin, want:
 
 User Story #1: A game that has audio(sound effects and music) so that the user becomes more engaged in the game.
 
