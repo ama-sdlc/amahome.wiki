@@ -2,14 +2,14 @@
 
 Alen Niu - Senior Coder, Development Team
 
-Alex Bastin - Product Owner, Development Team, Designer
+Alex Bastin - Scrum Master, Development Team, Designer
 
-Michael Cronin - Scrum Master, Development Team, Coder
+Michael Cronin - Product Owner, Development Team, Coder
 
 
 # **Sprint Backlog**
 
-As the product owner, Alex Bastin, I want:
+As the product owner, I Michael Cronin, want:
 
 User Story #1: A game that has audio(sound effects and music) so that the user becomes more engaged in the game.
 
